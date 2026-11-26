@@ -66,7 +66,7 @@ Below are some of the research software projects I develop and contribute to. A 
   <ul class="code-papers">
     <li><a href="https://doi.org/10.1093/mnras/stag1101">Optimising Foreground Modelling for Global 21cm Cosmology with GPU-Accelerated Nested Sampling</a> <span class="code-venue">MNRAS, 2026</span></li>
     <li><a href="https://arxiv.org/abs/2608.18962">Towards end-to-end Bayesian forward models in global 21-cm cosmology: surrogate modelling and marginalisation of beam uncertainty</a> <span class="code-venue">In review at MNRAS</span></li>
-    <li><a href="{{ '/assets/pdf/tutt_2026_sim2sci.pdf' | relative_url }}">A Cross-Domain Simulator and Benchmark for Uncertainty Quantification in Global 21-cm Inference</a> <span class="code-venue">Sim2Science, NeurIPS 2026</span></li>
+    <li><a href="https://arxiv.org/abs/2611.30444">A Cross-Domain Simulator and Benchmark for Uncertainty Quantification in Global 21-cm Inference</a> <span class="code-venue">Sim2Science, NeurIPS 2026</span></li>
     <li><a href="https://arxiv.org/abs/2606.16525">Scalable Bayesian data curation for next-generation radio experiments</a> <span class="code-venue">In review at MNRAS</span></li>
     <li><a href="https://arxiv.org/abs/2603.26489">Conditional Neural Bayes Ratio Estimation for Experimental Design Optimisation</a> <span class="code-venue">In review at IEEE TNNLS</span></li>
   </ul>
