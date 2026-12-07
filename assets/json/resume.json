@@ -24,7 +24,7 @@
       "awards": [
         "<strong>Harding Distinguished Postgraduate Scholar</strong> (2025): fully funded PhD scholarship supporting academically outstanding University of Cambridge students across all disciplines",
         "<strong>Cavendish Scholarship</strong> (2025): internal scholarship awarded by the Cavendish Laboratory to the top-ranked applicants to the PhD in Physics programme",
-        "<strong>UKRI AIRR Gateway Compute Grants</strong> (2026): primary researcher on three awards totalling up to 30,000 GPU hours, valued at c.£100,000",
+        "<strong>Compute Grants</strong> (2026): main researcher on compute grants totalling 38,000 GPU hours, valued at c.£140,000",
         "<strong>UKRI Travel Grant</strong> (2026): UKRI Digital Research Infrastructure funding to present at the AI in Radio Astronomy Workshop, Royal Observatory Edinburgh",
         "<strong>Postgraduate Research Fund Award</strong> (2026): Jesus College travel funding to present research at two international conferences"
       ],
@@ -54,7 +54,7 @@
       "studyType": "BSc Physics",
       "startDate": "2021-10-01",
       "endDate": "2024-09",
-      "area": "Took modules in pure mathematics, theoretical physics, and astrophysics, complemented by research projects in computational modelling, statistical inference, and observational techniques conducted within the Centre for Extragalactic Astronomy and the Institute for Computational Cosmology.",
+      "area": "Focused on theoretical and mathematical physics through modules across the Departments of Mathematical Sciences and Physics, with research projects in the Institute for Computational Cosmology and the Centre for Extragalactic Astronomy.",
       "courses": ["Grade: First Class Honours, 4th in Degree Programme (80%)"],
       "awards": [
         "<strong>Durham Physics Award</strong> (2023): awarded for outstanding first-class achievement in BSc Physics",
@@ -72,39 +72,6 @@
       "awards": [
         "<strong>Academic Scholarship</strong>: awarded by Churcher's College for academic excellence",
         "<strong>Horan Prize for Mathematics</strong>: awarded for outstanding achievement in mathematics"
-      ]
-    }
-  ],
-  "work": [
-    {
-      "name": "4th Battalion, The Parachute Regiment, British Army",
-      "position": "Army Reservist",
-      "url": "https://www.army.mod.uk/learn-and-explore/about-the-army/corps-regiments-and-units/infantry/parachute-regiment/",
-      "location": "UK",
-      "startDate": "2022-09-01",
-      "endDate": "Present",
-      "highlights": [
-        "Currently undertaking the Reserve Commissioning Course at the Royal Military Academy Sandhurst to lead a very high readiness airborne platoon (30 soldiers)."
-      ]
-    },
-    {
-      "name": "Entrepreneur First",
-      "position": "Investment Fellow",
-      "url": "https://www.joinef.com",
-      "location": "Cambridge, UK",
-      "startDate": "2026-11-01",
-      "endDate": "Present",
-      "highlights": ["Identifying and assessing technical founders and deep-tech startups across Cambridge."]
-    },
-    {
-      "name": "G-Research",
-      "position": "Spring into Quant Finance",
-      "url": "https://www.gresearch.com",
-      "location": "London, UK",
-      "startDate": "2026-03-01",
-      "endDate": "2026-04-30",
-      "highlights": [
-        "Selected from a graduate applicant pool with a <1% acceptance rate for G-Research's quantitative research spring internship programme."
       ]
     }
   ],
@@ -162,6 +129,39 @@
       "endDate": "Present",
       "highlights": [
         "Small-group supervisions for first-year undergraduates across the core of classical physics, including mechanics, special relativity, oscillations, waves and fields."
+      ]
+    }
+  ],
+  "work": [
+    {
+      "name": "4th Battalion, The Parachute Regiment, British Army",
+      "position": "Army Reservist",
+      "url": "https://www.army.mod.uk/learn-and-explore/about-the-army/corps-regiments-and-units/infantry/parachute-regiment/",
+      "location": "UK",
+      "startDate": "2022-09-01",
+      "endDate": "Present",
+      "highlights": [
+        "Currently undertaking the Reserve Commissioning Course at the Royal Military Academy Sandhurst to lead a very high readiness airborne platoon (30 soldiers)."
+      ]
+    },
+    {
+      "name": "Entrepreneur First",
+      "position": "Investment Fellow",
+      "url": "https://www.joinef.com",
+      "location": "Cambridge, UK",
+      "startDate": "2026-11-01",
+      "endDate": "Present",
+      "highlights": ["Identifying and assessing technical founders and deep-tech startups across Cambridge."]
+    },
+    {
+      "name": "G-Research",
+      "position": "Spring into Quant Finance",
+      "url": "https://www.gresearch.com",
+      "location": "London, UK",
+      "startDate": "2026-03-01",
+      "endDate": "2026-04-30",
+      "highlights": [
+        "Selected from a graduate applicant pool with a <1% acceptance rate for G-Research's quantitative research spring internship programme."
       ]
     }
   ],
